@@ -1,0 +1,4 @@
+﻿[
+  {"Name": "print$", "Path": "C:\\Windows\\system32\\spool\\drivers", "Description": "Printer Drivers", "MaximumAllowed": ""},
+  {"Name": "Users", "Path": "C:\\Users", "Description": "", "MaximumAllowed": ""}
+]

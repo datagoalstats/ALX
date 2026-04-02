@@ -1,0 +1,3 @@
+﻿[
+  {"Hostname": "RVIES1037", "Domain": "rintra5.ruag.com", "OS": "Microsoft Windows Server 2012 R2 Standard", "OSVersion": "6.3.9600", "ServicePack": "0", "Architecture": "64-bit", "TotalRAM_GB": 7.92, "CPUs": 4, "LogicalCores": 4, "SerialNumber": "D5F9E209-7E45-474A-B1E9-149789118EFB", "MachineGuid": "C366CCE3-EE09-4EE0-BFD4-50A68B16090D", "LastBoot": "2026-01-24 23:24:17", "AssessmentDate": "2026-04-02 12:28:13"}
+]

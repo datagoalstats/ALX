@@ -1,0 +1,21 @@
+﻿[
+  {"Name": "AzureMonAgentClientLocation", "Value": "C:\\Packages\\Plugins\\Microsoft.Azure.Monitor.AzureMonitorWindowsAgent\\1.39.0.0\\Monitoring\\Agent"},
+  {"Name": "ComSpec", "Value": "C:\\Windows\\system32\\cmd.exe"},
+  {"Name": "FP_NO_HOST_CHECK", "Value": "NO"},
+  {"Name": "IDENTITY_ENDPOINT", "Value": "http://localhost:40342/metadata/identity/oauth2/token"},
+  {"Name": "IMDS_ENDPOINT", "Value": "http://localhost:40342"},
+  {"Name": "NUMBER_OF_PROCESSORS", "Value": "4"},
+  {"Name": "OS", "Value": "Windows_NT"},
+  {"Name": "Path", "Value": "C:\\ProgramData\\Oracle\\Java\\javapath;C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Program Files\\AzureConnectedMachineAgent\\;C:\\Windows\\System32"},
+  {"Name": "PATHEXT", "Value": ".COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC"},
+  {"Name": "PROCESSOR_ARCHITECTURE", "Value": "AMD64"},
+  {"Name": "PROCESSOR_IDENTIFIER", "Value": "Intel64 Family 6 Model 143 Stepping 4, GenuineIntel"},
+  {"Name": "PROCESSOR_LEVEL", "Value": "6"},
+  {"Name": "PROCESSOR_REVISION", "Value": "8f04"},
+  {"Name": "PSModulePath", "Value": "C:\\Windows\\system32\\WindowsPowerShell\\v1.0\\Modules\\"},
+  {"Name": "TEMP", "Value": "C:\\Windows\\TEMP"},
+  {"Name": "TMP", "Value": "C:\\Windows\\TEMP"},
+  {"Name": "UATDATA", "Value": "C:\\Windows\\CCM\\UATData\\D9F8C395-CAB8-491d-B8AC-179A1FE1BE77"},
+  {"Name": "USERNAME", "Value": "SYSTEM"},
+  {"Name": "windir", "Value": "C:\\Windows"}
+]
